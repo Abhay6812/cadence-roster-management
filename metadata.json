@@ -1,0 +1,8 @@
+{
+  "name": "Cadence",
+  "description": "Smart Roster Management System for multi-brand, multi-process D2C operations teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
